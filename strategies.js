@@ -11,7 +11,7 @@
    r2   : yes | no | unknown | na   (SL-এর আগে দাম 1:2 দূরত্ব ছুঁয়েছে কিনা)
    log  : Prediction Log-এর নম্বর     chat : ["দিন#নম্বর"], chat.js থেকে আসে */
 
-window.UPDATED = "2026-12-25";
+window.UPDATED = "2026-12-26";
 
 window.SUMMARY = [
  "Retest সবচেয়ে বেশি এসেছে, কিন্তু entry প্রায় আসেইনি। দিক মিললেও Claude-এর zone বা সীমা বেশি কড়া ছিল।",
