@@ -27,7 +27,7 @@ header .note{color:#c4bbb0;font-size:16px}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;min-height:44px;padding:4px 14px;border-radius:6px;white-space:nowrap;font-weight:500}
-.tabs button:hover{background:#322d28}
+.tabs button:not([aria-selected=true]):hover{background:#322d28}
 .tabs [aria-selected=true]{background:var(--headink);color:var(--head);font-weight:700}
 .tabs :focus-visible{outline-color:#ff8a70;outline-offset:-3px}
 main{padding-block:30px 60px}
@@ -82,7 +82,7 @@ section h2+.lead{margin-top:8px}
 .txt{display:grid;gap:11px;align-content:start}
 .say{display:grid;gap:6px}
 .say p b,.res b{font-weight:700}
-.plan{padding-inline-start:20px;display:grid;gap:3px}
+ul.plan{padding-inline-start:20px;display:grid;gap:3px}
 .res{border-top:1px solid var(--line);padding-top:11px}
 .soft{color:var(--soft);font-size:15.5px}
 .pics{display:grid;gap:14px}
