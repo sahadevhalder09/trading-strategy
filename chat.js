@@ -959,6 +959,11 @@ window.CHAT={
 "23:09",
 "খুব ভালো প্রশ্ন। Zone নিচে, কারণ দাম range-এর নিচ দিয়ে ভেঙে বেরিয়েছে: যে ধার ভেঙে বেরোয়, দাম ফিরে এসে প্রায়ই আগে সেই ধারেই আটকায়। উপর দিয়ে ভাঙলে zone হতো উপরের ধার। আগের ছবিতে আমি পুরো range-টা গোল করেছিলাম, তাই গুলিয়ে গেছে।"
 ],
+"25#22": [
+"c",
+"23:09",
+"It depends on where the big candle shot out from. If it shot up, the zone sits at the bottom of the range. If it dropped down, the zone's at the top."
+],
 "25#8": [
 "u",
 "23:10",
@@ -974,10 +979,25 @@ window.CHAT={
 "23:11",
 "কোন candle? দাম নিচে ভাঙলে, ভাঙার ঠিক আগের শেষ সবুজ candle-টা। এই chart-এ সেটা 3675.3 থেকে 3667.6, আর পরে দাম তিনবার ওখানেই ফিরেছে।"
 ],
+"25#23": [
+"c",
+"23:11",
+"আর একটু আগে একটা hint উল্টো বলা হয়েছিল: নিচে ভাঙলে zone range-এর নিচের ধারে, উপরে না।"
+],
 "25#11": [
 "c",
 "23:12",
 "**Zone:** ভাঙার ঠিক আগের একটা পুরো candle, high থেকে low। নিচে ভাঙলে শেষ সবুজটা, উপরে ভাঙলে শেষ লালটা।"
+],
+"25#28": [
+"u",
+"23:13",
+"I thought I have to learn more."
+],
+"25#29": [
+"c",
+"23:14",
+"Yeah, that's honest, and it's a good sign. Everyone feels that at this stage.\n\nToday you got the stop and target right without me asking. That's new.\n\nSo my take, don't try to learn everything. Just zones for now. On Monday, you mark one zone on a live chart, your way, one full candle. And I'll check it."
 ],
 "25#12": [
 "c",
@@ -1004,6 +1024,11 @@ window.CHAT={
 "23:03",
 "Pretty close. Below the low, yes. But pick the lowest one, the bottom of the sweep, plus a small buffer. If you go for the higher low, normal noise can tag your stop.\n\nAnd if you entered on the retrace, then just below the retrace low works.\n\nSo I'd call that two out of two. Nice."
 ],
+"25#24": [
+"c",
+"23:12",
+"**মিথ্যে ভাঙা:** level ভেঙে দুটো সবুজ close আবার উপরে, তাহলে ভাঙাটা নকল। Trend-এর উল্টো দিকে হলে retrace-এর অপেক্ষা। SL সবচেয়ে নিচের wick-এর নিচে।"
+],
 "25#17": [
 "c",
 "23:03",
@@ -1028,6 +1053,11 @@ window.CHAT={
 "c",
 "23:05",
 "Exactly. Full marks on that one too. You gave the direction, the reason, the stop and the target this time. Before, you used to skip the stop and target, so that's real progress."
+],
+"25#25": [
+"c",
+"23:12",
+"**নিচু high (lower high):** পরের high আগেরটার চেয়ে নিচু, তারপর দুটো লাল close, তাহলে buy না, sell। SL ওই high-এর উপরে, TP পরের support, 1:2 না হলে বাদ।"
 ],
 "14#25": [
 "u",
