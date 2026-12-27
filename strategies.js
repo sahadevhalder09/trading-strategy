@@ -22,6 +22,9 @@ window.SUMMARY = [
 window.TABS = [
  {id:"sweep", group:"strategy", name:"A. Sweep", short:"Sweep",
   line:"ভিড়ের SL তুলে দাম ঘোরে।",
+  video:{src:"videos/sweep.mp4", poster:"videos/sweep.webp", title:"Video: আগের দিনের High-এ sweep, তারপর sell",
+   notes:["Candle-গুলো বোঝানোর জন্য আঁকা। শেষে 14 Dec-এর chart-টা Sahadev-এর আসল, তবে ফল জানার পরে দেখা।",
+    "Video-তে sell হয় retrace-এর পরে, প্রথম লাল close-এ। নিচের পুরনো নিয়মে entry তার আগেই, close ভিতরে ফিরলে।"]},
   rule:{when:"দাম পুরনো high বা low-এর একটু বাইরে যায়, তারপর ভিতরে ফেরে। বাইরে 15m close থাকবে 0টা, খুব বেশি হলে 1টা।",
    entry:"15m close আবার ভিতরে, buffer ($4-5) পেরিয়ে।", sl:"Sweep-এর wick-এর $2 বাইরে।", tp:"পরের level, কমপক্ষে 1:2।",
    skip:"Level-এর বাইরে 2টা বা বেশি close হলে, level C grade হলে, বা 1H-এ উল্টো দিকে টাটকা শক্ত candle থাকলে।"},
