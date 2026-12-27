@@ -67,7 +67,7 @@ section h2+.lead{margin-top:8px}
 .cnt{display:grid;gap:14px}
 .cnt h4{margin:0 0 7px;font-size:16px;font-weight:600}
 .cnt h4 b{font-size:22px;margin-inline-end:4px}
-.cnt p{font-size:15.5px;color:var(--soft)}
+.cnt p{font-size:15.5px;color:var(--soft)}.cnt .units+p{margin-top:8px}
 .facts{list-style:none;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:4px;font-size:16px}
 .card ul.pl{padding-inline-start:20px;display:grid;gap:7px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -196,7 +196,7 @@ function entry(e,tab){
  return `<article class="e${pics?"":" one"}" id="e-${tab}-${e.id}" tabindex="-1"><div class="txt">
  <div class="top">${ico}<span><b>${day(e.d)}</b>, ${wd(e.d)}, ${X(clock(e.t))}<br>${K[e.kind]}${isEv(e)?`: <span class="st ${e.res}">${status(e)}</span>`:""}${e.seen?` (${X(e.seen)})`:""}</span></div>
  <h3>${X(e.title)}</h3>
- ${e.calls?`<ul class="call">${e.calls.map(c=>`<li><i class="u ${c.res}" aria-hidden="true">${G[c.res]}</i><span><b>${X(c.who)}:</b> ${X(c.say)}. <span class="st ${c.res}">${W[c.res]}</span></span></li>`).join("")}</ul>`:""}
+ ${e.calls?`<ul class="call">${e.calls.map(c=>`<li><i class="u ${c.res}" aria-hidden="true">${G[c.res]}</i><span><b>${X(c.who)}:</b> ${X(c.say)}। <span class="st ${c.res}">${W[c.res]}</span></span></li>`).join("")}</ul>`:""}
  ${e.sahadev||e.claude?`<div class="say">${e.sahadev?`<p><b>Sahadev:</b> ${X(e.sahadev)}</p>`:""}${e.claude?`<p><b>Claude:</b> ${X(e.claude)}</p>`:""}</div>`:""}
  ${e.plan?`<div><b>${isEv(e)&&e.kind!=="after"?"Plan":"কী ছিল"}</b><ul class="plan">${e.plan.map(p=>`<li>${X(p)}</li>`).join("")}</ul></div>`:""}
  ${e.result?`<p class="res"><b>${e.kind==="talk"?"দাঁড়াল:":"ফল:"}</b> ${X(e.result)}</p>`:""}
