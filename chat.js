@@ -919,6 +919,71 @@ window.CHAT={
 "12:49",
 "Haan, thik. Amar sweep zone chhilo 3750-3756, market 3747-e reverse korechhe, mane amar level-er pray $3 aagei.\n\nDik ta thik chhilo, kintu level-ta beshi dure dhorechhilam. Equal high-er sweep onek somoy shudhu kayek dollar upore giyei ghure jay, karon stop gulo thake high-er thik upore, 10-15 dollar upore na.\n\nTai ekhan theke shikha: fixed level-e order na rekhe, 3740-er upore wick ar 15m close abar 3740-er niche, ei confirmation-e entry nebe. Tahole sweep 3742-e thamuk ba 3755-e, tumi miss korbe na."
 ],
+"27#6": [
+"u",
+"15:53",
+"(এঁকে দেখিয়েছে: Previous day high-এর উপরে Sweep, Strong rejection, Retracement, তারপর SELL, নিচে Target)\n\nHey I will see the things you shared in a few minutes. Before that I share a strategy that is a liquidity sweep strategy. Let's follow only this strategy. What do you want to say about this? Read that strategy and let me know if it will work or not."
+],
+"27#7": [
+"c",
+"15:54",
+"Strategy-টা ভালো, আর শুধু এটাই follow করার পক্ষে আমিও। কিন্তু কাজ করবেই, সেটা এখনও বলা যায় না।\n\n- **ভালো দিক:** তুমি sweep-এই sell করছ না, rejection আর retrace-এর অপেক্ষা করছ। একজনের gold-এর প্রায় 2 বছরের হিসাবে শুধু sweep দেখে ঢোকা ছিল প্রায় 50-50। তিনি নিজে trading tool বেচেন, তাই ওটা শেষ কথা না।\n- **দুর্বল দিক:** ছবিতে SL, target আর \"strong rejection\" কতটা, লেখা নেই। আর আমাদের লেখা 7টা sweep-এর 3টায় দিক মিলেছিল, কিন্তু entry পাইনি।\n\nতোমার নিজের 14 Dec-এর chart-এ এটা হুবহু হয়েছিল, ছবিতে দেখো। Target লেগেছিল, তবে আমি ফল জেনে দাগ দিয়েছি, তাই এটা প্রমাণ না।\n\nআমি এই নিয়মগুলো বসাতে বলব:\n\n1. **Sweep:** দাম আগের দিনের high-এর উপরে গিয়ে 15m candle আবার নিচে close করবে।\n2. **Rejection:** এরপর একটা বড় লাল candle চাই।\n3. **Sell:** দাম একটু উপরে ফিরে 1ম লাল close দিলে।\n4. **SL:** retrace-এর high-এর একটু উপরে, target 1:2। জায়গা না থাকলে বাদ।\n5. **Trade নয়:** 15m candle high-এর উপরেই close করতে থাকলে, বা retrace না এলে।\n\nআগের দিনের low-তে ঠিক উল্টো, buy। সকালে 2 বার retrace বলেছিলাম, এটা নিলে ওটা বন্ধ রাখো। 20টা paper trade-এর আগে আর strategy বদলানো যাবে না।\n\nএই 5টা নিয়মে রাজি?"
+],
+"27#11": [
+"u",
+"15:57",
+"... why we mark that zone, why we place that trade, and what the 1:1:2 ratio is. If I took the 1:2 ratio then why should I take the TP? Everything with the reason."
+],
+"27#12": [
+"c",
+"15:59",
+"- **Level কেন:** আগের দিনের high-এর একটু উপরে অনেক seller-এর SL থাকে।\n- **Sell আর SL কেন:** retrace-এর পর 1ম লাল close মানে seller ফিরেছে, আর SL-এ দাম গেলে ধারণাটাই ভুল।\n- **1:2 কেন:** 10টার মধ্যে 6টা ভুল হলেও 2 ভাগ লাভ থাকে (4×2 - 6×1)। Spread আর খরচ এতে ধরিনি।\n- **TP কেন:** 14 Dec-এ target ছোঁয়ার পর দাম আবার sell-এর দামের উপরে উঠেছিল। TP না থাকলে তখন ওই লাভ মুছে যেত।"
+],
+"27#4": [
+"u",
+"10:44",
+"Reclaim-এর strategy-টা আমাকে একটু details-এ screenshot-এর সঙ্গে দেখাতে পারবে কি, বলুন?"
+],
+"27#5": [
+"c",
+"10:45",
+"Reclaim মানে দাম একটা level ভেঙে নিচে যায়, টেকে না, আবার উপরে ফিরে আসে। তখন long খুঁজি।\n\nপ্রথম ছবিটা তোমার 23 Dec-এর chart, নম্বর মিলিয়ে দেখো:\n\n1. **নকল ভাঙা:** দাম 3585-এর নিচে 3582.8 পর্যন্ত গেল।\n2. **2টা সবুজ close:** 3591.0, তারপর আরও উঁচুতে 3596.4।\n3. **ফেরা আর entry:** দাম 3589-এ নেমে সবুজ close দিল 3594-এ। SL 3588.5, 1:2 target 3605, সেটা লেগেছে।\n\nতুমি ঢুকেছিলে 3590.9-এ, 1ম সবুজের পরেই। লাভ হয়েছে, কিন্তু ওটা তাড়াতাড়ি ছিল। দ্বিতীয় ছবিতে 14 Dec-এ ঠিক এভাবেই 1টা সবুজ দেখে ঢুকে SL লেগেছিল।\n\n2টা সবুজের এই নিয়ম 3 বার মিলেছে, কয়েকটা পরে chart দেখে ধরা, তাই এখনও প্রমাণিত না।\n\nএবার তুমি বলো: 2টা সবুজের পর দাম না ফিরে সোজা উপরে চলে গেলে কী করবে?"
+],
+"27#0": [
+"u",
+"10:43",
+"এখনো পর্যন্ত আমরা paper training-এ কয়টা training নিয়েছি?"
+],
+"27#1": [
+"c",
+"10:43",
+"মোট 6টা trade আমার হিসাবে আছে: 2টা লাভ, 2টা loss, 1টা cost-এ বন্ধ, আর 1টার ফল জানা নেই।\n\n- **14 Dec:** long, loss।\n- **22 Dec:** short, লাভ (তোমার 2 বার retrace)।\n- **23 Dec:** 4টা long: লাভ, cost-এ বন্ধ, ফল অজানা, loss।\n\nএর 5টাতেই entry নিয়মমতো হয়নি, বেশিরভাগ candle close হওয়ার আগে বা দুর্বল close-এ। বাকি 1টায় নিয়ম মানা হয়েছিল কি না লেখা নেই। তাই যে 20টার কথা বললাম, সেটা আমি কাল থেকে 0 ধরে গুনতে বলব।\n\n22 Dec-এরটা paper ছিল, তুমি বলেছ। বাকি 5টাও কি paper ছিল?"
+],
+"27#2": [
+"u",
+"10:44",
+"মোট পাঁচটা trade নিয়েছিলে, তার মধ্যে কোন strategy-তে সবথেকে বেশি trade নিয়েছি এবং কোন strategy-তে কম, কোনটাতে loss হয়েছে, কোনটাতে loss"
+],
+"27#3": [
+"c",
+"10:44",
+"Range-এ সবচেয়ে বেশি, 2টা trade নিয়েছ, আর বাকি 4টা strategy-তে 1টা করে, মোট 6টা।\n\n- **Range:** 2টা, 1টা loss, 1টার ফল জানা নেই।\n- **Sweep:** 1টা, loss।\n- **Retest:** 1টা, লাভও না loss-ও না, cost-এ বন্ধ।\n- **মিথ্যে ভাঙা (reclaim):** 1টা, লাভ।\n- **2 বার retrace:** 1টা, লাভ।\n\nRange-এর দুটোই candle close হওয়ার আগে ঢোকা, আর loss-টা ছিল range-এর মাঝখানে, মাত্র 1:1.2-তে। তাই আমি বলব range আপাতত বন্ধ রাখো।\n\nলাভের দুটো strategy-ও এখনও প্রমাণিত না, 1টা করে trade দেখে কিছু বলা যায় না। তোমার 2 বার retrace-টাই আগে 20 বার পরীক্ষা করা ভালো।"
+],
+"27#8": [
+"u",
+"15:54",
+"I think we can do a partnership. I am struggling on the gold chart with finding zones and levels and I think you can take over this part. My job was maybe that I will find the trade based on your level and zone. What do you say? What do you want to say about that plan?"
+],
+"27#9": [
+"c",
+"15:54",
+"হ্যাঁ, রাজি, ভাগটা ভালো। Level আমি দেব, trade খুঁজবে তুমি।\n\n- **আমার কাজ:** রোজ সকালে আগের দিনের high আর low, সঙ্গে সবচেয়ে বেশি 2টা zone তোমার chart-এ দাগ দেওয়া। কেন ওই level, সেটাও এক লাইনে।\n- **তোমার কাজ:** ওই level-এ sweep, rejection আর retrace খোঁজা। পেলে entry-র আগে chart, SL, target আর কারণ পাঠানো।\n- **তারপর আমি:** নিয়ম মেনেছে কি না সোজা বলব, আর ফল লিখে রাখব।\n\nদুটো কথা আগে জেনে রাখো। আমি live দাম দেখতে পাই না, তাই তোমার screenshot ছাড়া level দিতে পারব না। আর আমার level-ও ভুল হয়: গত সপ্তাহে আমার বেশিরভাগ plan-এ entry-ই আসেনি, zone খুব কড়া ছিল।\n\nএকটা জিনিস আমি যোগ করতে বলব: রোজ 1টা level তুমি আগে নিজে দাগ দাও, তারপর আমারটা দেখো। নাহলে আমি না থাকলে তুমি আটকে যাবে।\n\nকাল সকাল 9:30-এ 4H, 1H আর 15m-এর 3টা screenshot দিয়ে শুরু করি?"
+],
+"27#10": [
+"u",
+"15:55",
+"হ্যাঁ, কাল 9:30"
+],
 "25#0": [
 "u",
 "23:06",
