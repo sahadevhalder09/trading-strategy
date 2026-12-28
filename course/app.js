@@ -6,7 +6,7 @@ const X=s=>String(s??"").replace(/-(?=[\u0980-\u09FF])/g,"-\u2060").replace(/[&<
 const MON="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "),WD=["রবি","সোম","মঙ্গল","বুধ","বৃহস্পতি","শুক্র","শনি"];
 const ymd=d=>d.split("-").map(Number),day=d=>{const[,m,n]=ymd(d);return n+" "+MON[m-1]},wday=d=>{const[y,m,n]=ymd(d);return WD[new Date(y,m-1,n).getDay()]+"বার"};
 const clock=t=>{const[h,m]=t.split(":").map(Number);return(h%12||12)+":"+String(m).padStart(2,"0")+(h<12?" AM":" PM")};
-const RES={learn:"শেখা",noentry:"Entry হয়নি",wrong:"ধারণা ভুল",sl:"SL লাগল",tp:"Target লাগল",cost:"Cost-এ বন্ধ",win:"লাভে বন্ধ",live:"ফল এখনও বাকি"};
+const RES={learn:"শেখা",noentry:"Entry হয়নি",wrong:"ধারণা ভুল",sl:"SL লাগল",tp:"Target লাগল",cost:"Cost-এ বন্ধ",mid:"ঠিকও না, ভুলও না",live:"ফল এখনও বাকি"};
 const course=id=>C.find(c=>c.id===id),dayOf=d=>D.find(x=>x.d===d);
 
 /* হিসাব: R[lesson] = {done, ans, at}। browser-এ থাকে, আর claude.ai-তে খুললে database-এও, তাই phone আর Mac মিলে যায়।
@@ -41,7 +41,7 @@ const vid=v=>`<video controls playsinline preload="metadata" src="videos/${X(v.f
 /* lesson-এর টিক-তালিকা */
 const ticks=(c,at,short)=>{const k=nextL(c),all=nDone(c)===c.lessons.length;return c.lessons.map((l,i)=>`<a class="tk${(at??(all?-1:k))===i?" on":""}" href="#${c.id}-${i+1}"${at===i?' aria-current="page"':""} aria-label="${X("Lesson "+(i+1)+": "+l.title+said(c,i))}">${num(c,i,(at??(all?-1:k))===i)}<span>${X(short?l.map:l.title)}</span></a>`).join("")};
 
-function slots(c){const t=TR.filter(x=>x.course===c.id),g=GOAL[c.id];return `<div class="slots" role="img" aria-label="${g}টার মধ্যে ${t.length}টা হয়েছে">${Array.from({length:g},(_,i)=>t[i]?`<i class="${X(t[i].res)}">${{tp:"✓",sl:"✕",cost:"=",open:"…"}[t[i].res]||""}</i>`:"<i></i>").join("")}</div>`}
+function slots(c){const t=TR.filter(x=>x.course===c.id),g=GOAL[c.id];return `<div class="slots" role="img" aria-label="${g}টার মধ্যে ${t.length}টা হয়েছে">${Array.from({length:g},(_,i)=>t[i]?`<i class="${X(t[i].res)}">${{tp:"✓",sl:"✕",cost:"=",mid:"=",open:"…"}[t[i].res]||""}</i>`:"<i></i>").join("")}</div>`}
 const OPEN=C.filter(c=>c.status==="open"),left=()=>OPEN.find(c=>nDone(c)<c.lessons.length);
 const cards=a=>`<ul class="cards n${a.length}">${a.map((x,i)=>{const n=nDone(x),L=x.lessons.length;return `<li><a class="card" data-c="${x.id}" href="#${x.id}">${box(.9,31+i*17)}<div class="cd">${chalk(x)}<div><h3>${X(x.name)}</h3><p>${X(x.line)}</p><p class="cn">${n===L?"শেষ":n+" / "+L+" lesson"}</p></div></div></a></li>`}).join("")}</ul>`;
 const list=()=>`<section class="top"><div class="wrap"><h1 tabindex="-1">সব course</h1><p class="lead">${OPEN.length}টা strategy, ${OPEN.length}টা course। Trade এখন শুধু Sweep-এ, তাই ওটা আগে শেষ করো।</p>${cards(C)}</div></section><div class="sec"></div>`;
@@ -56,7 +56,7 @@ function home(){const c=left()||OPEN[0],n=nDone(c),L=c.lessons.length,k=nextL(c)
 
 const tagsOf=d=>C.filter(c=>CH[d].some(m=>(m.c||[]).includes(c.id)));
 const dayRow=(x,f)=>`<li><a href="#day-${x.d}${f?"-"+f:""}"><div class="when"><b>${day(x.d)}</b><span>${wday(x.d)}</span></div><strong>${X(f&&x.courses?.[f]?.line||x.title)}</strong><span class="tags">${f?"":tagsOf(x.d).map(c=>`<span class="tag" data-c="${c.id}">${X(c.name)}</span>`).join("")}</span></a></li>`;
-const tally=s=>[[s.right,"টা ঠিক"],[s.wrong,"টা ভুল"],[s.neither,"টা cost-এ বন্ধ"],[s.unknown,"টার ফল জানা নেই"],[s.open,"টা এখনও খোলা"]].filter(x=>x[0]).map(x=>x.join("")).join(", ");
+const tally=s=>[[s.right,"টা ঠিক"],[s.wrong,"টা ভুল"],[s.neither,"টা ঠিকও না ভুলও না"],[s.unknown,"টার ফল জানা নেই"],[s.open,"টা এখনও খোলা"]].filter(x=>x[0]).map(x=>x.join("")).join(", ");
 
 function head(c,tab){const s=ST[c.id],n=D.filter(x=>x.courses?.[c.id]).length;
  return `<section class="top"><div class="wrap"><a class="back" href="#courses">সব course</a><div class="plate wide">${box(9,9,1)}<div class="pl"><div><h1 tabindex="-1">${X(c.name)}</h1><p>${X(c.line)}</p></div>${chalk(c)}</div></div>
