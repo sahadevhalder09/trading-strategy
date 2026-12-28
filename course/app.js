@@ -146,7 +146,7 @@ function route(first){const h=location.hash.slice(1),m=/^day-(\d{4}-\d\d-\d\d)(?
  $("main").innerHTML=html;$("main").dataset.c=cc||"sweep";document.title=t?t+" | Trading শেখা":"Trading শেখা";
  document.querySelectorAll("[data-nav]").forEach(a=>a.dataset.nav===nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  now=then?null:"plain";if(then){then();now=()=>lessonState(...cur)}if(!first){scrollTo(0,0);$("main").querySelector("h1")?.focus({preventScroll:true})}}
-addEventListener("hashchange",()=>{if(location.hash==="#main")return;route()});
+addEventListener("hashchange",()=>{if(location.hash==="#main")return;$("box").close();route()});
 $("main").addEventListener("click",e=>{
  const g=e.target.closest("[data-img]");if(g){$("big").src="images/"+g.dataset.img;$("big").alt=$("cap").textContent=g.dataset.cap;zoom(false);$("box").showModal();return}
  if(e.target.closest("[data-ord]")){newest=!newest;const y=scrollY;route(true);scrollTo(0,y);$("main").querySelector("[data-ord]").focus({preventScroll:true});return}
