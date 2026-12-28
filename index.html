@@ -144,7 +144,7 @@ const K={plan:"আগে বলা plan",trade:"Sahadev-এর trade",after:"প
 const isEv=e=>e.kind==="plan"||e.kind==="trade"||e.kind==="after";
 const inTab=id=>E.filter(e=>e.tabs.includes(id));
 const count=(L,f)=>L.filter(f).length;
-const status=e=>e.kind==="talk"?"":e.kind==="call"?"":W[e.res][0].toUpperCase()+W[e.res].slice(1)+(e.dir&&e.res==="noentry"?", তবে দিক মিলেছিল":"");
+const status=e=>e.kind==="talk"?"":e.kind==="call"?"":e.open?"এখনও খোলা, ফল আসেনি":W[e.res][0].toUpperCase()+W[e.res].slice(1)+(e.dir&&e.res==="noentry"?", তবে দিক মিলেছিল":"");
 const unit=(e,tab)=>`<button type="button" class="u ${e.res} ${e.kind}" data-go="${tab}" data-id="${e.id}" title="${X(day(e.d)+": "+e.title)}" aria-label="${X(day(e.d)+", "+e.title+": "+K[e.kind]+", "+status(e))}">${G[e.res]}</button>`;
 const old=L=>[...L].reverse();
 const calls=(id,who)=>old(inTab(id)).flatMap(e=>(e.calls||[]).filter(c=>c.who===who).map(c=>({...c,e})));
