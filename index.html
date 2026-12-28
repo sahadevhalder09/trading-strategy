@@ -149,7 +149,7 @@ const unit=(e,tab)=>`<button type="button" class="u ${e.res} ${e.kind}" data-go=
 const old=L=>[...L].reverse();
 const calls=(id,who)=>old(inTab(id)).flatMap(e=>(e.calls||[]).filter(c=>c.who===who).map(c=>({...c,e})));
 const cunit=c=>`<button type="button" class="u ${c.res}" data-go="direction" data-id="${c.e.id}" title="${X(day(c.e.d)+": "+c.say)}" aria-label="${X(day(c.e.d)+", "+c.who+", "+c.say+": "+W[c.res])}">${G[c.res]}</button>`;
-const key=`<div class="key"><span><i class="u right">✓</i>ঠিক</span><span><i class="u wrong">✕</i>ভুল</span><span><i class="u noentry">–</i>entry হয়নি</span><span><i class="u neither">=</i>cost-এ বন্ধ</span><span><i class="u unknown">?</i>ফল জানা নেই</span><span><i class="u after fit">✓</i>ফলের পরে দেখা, মিলেছে</span><span><i class="u right trade">✓</i>মোটা ঘের: Sahadev ঢুকেছিল</span></div>`;
+const key=`<div class="key"><span><i class="u right">✓</i>ঠিক</span><span><i class="u wrong">✕</i>ভুল</span><span><i class="u noentry">–</i>entry হয়নি</span><span><i class="u neither">=</i>মাঝপথে বা cost-এ বন্ধ</span><span><i class="u unknown">?</i>ফল জানা নেই</span><span><i class="u after fit">✓</i>ফলের পরে দেখা, মিলেছে</span><span><i class="u right trade">✓</i>মোটা ঘের: Sahadev ঢুকেছিল</span></div>`;
 
 function strip(id){const L=old(inTab(id).filter(isEv)),b=L.filter(e=>e.kind!=="after"),a=L.filter(e=>e.kind==="after");
  return `<div class="units">${b.map(e=>unit(e,id)).join("")}${b.length&&a.length?'<span class="sep"></span>':""}${a.map(e=>unit(e,id)).join("")}</div>`}
