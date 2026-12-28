@@ -18,13 +18,13 @@ window.DAYS=[
   thought:"দিনে: 3750-3756-এ sweep, তারপর পতন। রাতে: 3676-এ sweep হয়েছে, তাই long।",
   result:"দাম 3747.7 থেকেই ঘুরে 3688 ছুঁয়েছে, আমাদের দাগের আগে। রাতের long কেটেছে, কারণ 3676-এর নিচে আগেই 2-3টা close ছিল।",
   learn:"2টা বা বেশি close বাইরে মানে sweep না, level ভেঙেছে।",res:"sl",
-  imgs:[["d14-sweep.webp","15m, 14 Dec: 3740-এর উপরে sweep, তারপর পতন"],["d14-sl.webp","15m, 14 Dec রাত: level-এর নিচে close, তারপর SL"]]},
+  imgs:[["f-sweep.webp","15m, 14 Dec: 3740-এর উপরে sweep, তারপর পতন"],["f-three.webp","15m, 14 Dec রাত: level-এর নিচে close, তারপর SL"]]},
  retest:{
   line:"3676 ভেঙে ফিরে আটকাল, কিন্তু short কেউ নেয়নি।",
   thought:"1H close 3676-এর নিচে হলে, 3676-এ ফিরে আটকালে short।",
   result:"3টা close নিচে, দাম ফিরে আটকাল, তারপর 3655 পর্যন্ত। Sahadev ওখানে long নিয়েছিল, SL লেগেছে।",
   learn:"নিচ থেকে level-এ ফিরে আসা মানে retest। ওখানে short খুঁজি, long না।",res:"noentry",
-  imgs:[["d14-retest.webp","15m, 14 Dec রাত: রঙিন ঘরটা Sahadev-এর long"]]}}},
+  imgs:[["f-retest.webp","15m, 14 Dec রাত: রঙিন ঘরটা Sahadev-এর long"]]}}},
 {d:"2026-12-15",title:"Reclaim-এর নিয়ম, আর খবরে বড় পতন",courses:{sweep:{
   line:"দুই দিকের দুটো plan, দাম কোনোটাতেই পৌঁছায়নি।",
   thought:"3641-এর নিচে wick হলে long। 3723-এর উপরে wick হলে short।",
@@ -36,7 +36,7 @@ window.DAYS=[
   thought:"\"1ম সবুজের পরে 2য় সবুজ যদি line-এর উপরে close করে, ওটাকে buyers confirmed ভেবে long নিতে পারি।\"",
   result:"সকালের ওঠাটা পরে দেখা, প্রায় 1:1.6। রাতে খবরের পতনের পর long বাদ রাখা হলো, দাম উঠে গেল 3703 পর্যন্ত।",
   learn:"1টা সবুজ যথেষ্ট না। 14 Dec রাতের long তাই টেকেনি।",res:"noentry",
-  imgs:[["d15-reclaim.webp","15m, 15 Dec সকাল: 1 আর 2 হলো দুটো সবুজ close"]]},
+  imgs:[["f-reclaim15.webp","15m, 15 Dec সকাল: 1 আর 2 হলো দুটো সবুজ close"]]},
  retest:{
   line:"3676-এ short-এর plan, সকালেই বাদ।",
   thought:"3676-এ ফিরে 15m close 3671-এর নিচে হলে short।",
@@ -102,7 +102,7 @@ window.DAYS=[
   thought:"3594-এর উপরে close হয়ে একটু ফিরলে long।",
   result:"3594-এর উপরে close হয়নি। রাতে দাম 3567.9 থেকে ফিরে 2টা সবুজ close দিল, তারপর 3621.9।",
   learn:"ভাঙা level-এর উপরে 2টা সবুজ close মানে ভাঙাটা হয়তো নকল। এটা ফল জানার পরে দেখা।",res:"learn",
-  imgs:[["d22-false-break.webp","15m, 22 Dec রাত: 1 আর 2 হলো দুটো সবুজ close"],["d22-1649.webp","15m, 22 Dec 4:49 PM: দাম ঠিক 3594-এ"]]},
+  imgs:[["f-false.webp","15m, 22 Dec রাত: 1 আর 2 হলো দুটো সবুজ close"],["d22-1649.webp","15m, 22 Dec 4:49 PM: দাম ঠিক 3594-এ"]]},
  retest:{
   line:"দিনভর কয়েকটা retest-এর plan, একটাতেও entry হয়নি।",
   thought:"সকালে: 3613-এ ফিরে লাল close হলে short। বিকেলে: 3587.5 ভাঙলে short।",
@@ -120,7 +120,7 @@ window.DAYS=[
   thought:"\"Breakout-এর পর 2 বার retrace করলে market আবার সেই trend continue করে।\"",
   result:"Entry 3591.1, target 3575.4 লেগেছে। কিন্তু entry ছিল লাল close-এর আগে, আর SL বেঁচেছে মাত্র $0.6-এর জন্য।",
   learn:"দিক ঠিক ছিল, entry আর SL নিয়মের বাইরে। নিয়মে sell 3587.9, SL 3594.3।",res:"tp",
-  imgs:[["d22-two-retrace.webp","15m, 22 Dec: 1 আর 2 হলো দুটো retrace"],["d22-note.webp","Sahadev-এর হাতে লেখা নোট, 22 Dec"]]}}},
+  imgs:[["f-two.webp","15m, 22 Dec: 1 আর 2 হলো দুটো retrace"],["d22-note.webp","Sahadev-এর হাতে লেখা নোট, 22 Dec"]]}}},
 {d:"2026-12-23",title:"সকালে মিথ্যে ভাঙা, বিকেলে range",courses:{sweep:{
   line:"দাম সকালের high পেরিয়ে 3613.6 থেকে ফিরল, short হলো না।",
   thought:"2:30 PM-এর candle লাল close হলে এটা sweep, তখন 3610-এ short।",
@@ -132,7 +132,7 @@ window.DAYS=[
   thought:"2টা সবুজ close, তারপর একটু ফেরা, তারপর long।",
   result:"Sahadev 1ম সবুজের পরেই 3590.9-এ ঢুকল, target 3607.9 লেগেছে। Claude-এর কড়া সীমায় entry হয়নি, 15 cent-এর জন্য।",
   learn:"লাভ হলেই entry ঠিক ছিল, এমন না। নিয়মের entry হতো 3594।",res:"tp",
-  imgs:[["d23-early-right.webp","15m, 23 Dec: আগেভাগে entry 3590.9 আর ঠিক entry 3594"],["d23-1159.webp","15m, 23 Dec 11:59 AM: দাম একটু ফিরেছে, candle তখনও লাল"]]},
+  imgs:[["f-early.webp","15m, 23 Dec: আগেভাগে entry 3590.9 আর ঠিক entry 3594"],["d23-1159.webp","15m, 23 Dec 11:59 AM: দাম একটু ফিরেছে, candle তখনও লাল"]]},
  retest:{
   line:"সকালে short বাদ দিয়ে loss বাঁচল, দুপুরের long cost-এ বন্ধ।",
   thought:"3585 ভাঙলে 3586-3588-এ ফিরে লাল close হলে short।",
@@ -170,25 +170,25 @@ window.DAYS=[
   thought:"\"SL-এ কেটেছে।\"",
   result:"SL না সরিয়ে রাখাটা ঠিক কাজ ছিল। দাম পরে 3568 পর্যন্ত নেমেছিল।",
   learn:"ভুল ছিল জায়গা: range-এর মাঝখান, আর লাভ মাত্র 1:1.2।",res:"learn",
-  imgs:[["d23-range-middle.webp","15m, 23 Dec বিকেল: মাঝখানে entry, SL লেগেছে"]]}}},
+  imgs:[["f-middle.webp","15m, 23 Dec বিকেল: মাঝখানে entry, SL লেগেছে"]]}}},
 {d:"2026-12-25",title:"Call-এ প্রশ্ন আর উত্তর, zone আঁকা শেখা",courses:{reclaim:{
   line:"Call-এর প্রশ্নে মিথ্যে ভাঙা ঠিক চিনল Sahadev।",
   thought:"Level ভেঙে 2টা সবুজ close আবার উপরে: সত্যি ভাঙা, না মিথ্যে?",
   result:"Sahadev বলল মিথ্যে, আর SL low-এর নিচে। দুটোই ঠিক।",
   learn:"SL সবচেয়ে নিচের wick-এর নিচে। একটু ফেরার পরে ঢুকলে ওই ফেরার low-এর নিচে।",res:"learn",
-  imgs:[["d22-false-break.webp","22 Dec-এর chart-এ এই একই আকার, call-এ দেখানো ছবি না"]]}}},
+  imgs:[["f-false.webp","22 Dec-এর chart-এ এই একই আকার, call-এ দেখানো ছবি না"]]}}},
 {d:"2026-12-27",title:"ঠিক হলো, এখন শুধু sweep",courses:{sweep:{
   line:"Sahadev এই strategy-টা বেছে নিল: high-এ sweep, retrace, তারপর sell।",
   thought:"\"Let's follow only this strategy.\"",
   result:"Claude 5টা নিয়ম প্রস্তাব করেছে, পরের দিন সকালে Sahadev হ্যাঁ বলেছে। Level দাগ দেবে Claude, trade খুঁজবে Sahadev। আগে 20টা paper trade।",
   learn:"1:2 হলে 10টার 6টা ভুল হলেও 2 ভাগ হাতে থাকে (খরচ ধরা হয়নি)।",res:"learn",
-  imgs:[["d14-pdh-steps.webp","15m, 14 Dec-এর chart, 27 Dec-এ দাগানো: 1 sweep, 2 বড় লাল, 3 retrace"]]},
+  imgs:[["f-pdh.webp","15m, 14 Dec-এর chart, 27 Dec-এ দাগানো: 1 sweep, 2 বড় লাল, 3 retrace"]]},
  reclaim:{
   line:"দুটো আসল chart-এ reclaim ধাপে ধাপে দেখা।",
   thought:"Sahadev strategy-টা chart-এর সঙ্গে details-এ দেখতে চাইল।",
   result:"23 Dec-এরটা মিলেছে, 14 Dec-এরটা মেলেনি। তফাত: 2টা সবুজ close, না 1টা।",
   learn:"প্রশ্ন ছিল, দাম না ফিরে সোজা উপরে গেলে কী করবে? Lesson 3-এ উত্তর আছে।",res:"learn",
-  imgs:[["d23-reclaim-steps.webp","15m, 23 Dec-এর chart: 1 মিথ্যে ভাঙা, 2 দুটো সবুজ close, 3 ফেরা আর entry"]]},
+  imgs:[["f-reclaim.webp","15m, 23 Dec-এর chart: 1 মিথ্যে ভাঙা, 2 দুটো সবুজ close, 3 ফেরা আর entry"]]},
  range:{
   line:"হিসাবে দেখা গেল, range-এই সবচেয়ে বেশি trade।",
   thought:"\"কোন strategy-তে সবথেকে বেশি trade নিয়েছি?\"",
@@ -200,7 +200,7 @@ window.DAYS=[
   thought:"Claude বলেছিল, 2 বার retrace-টাই আগে 20 বার পরীক্ষা করতে।",
   result:"Sahadev পরে শুধু Sweep বেছে নিল, তাই এটা আপাতত বন্ধ।",
   learn:"1টা ঠিক trade দেখে কিছু বলা যায় না।",res:"learn",
-  imgs:[["d22-two-retrace.webp","15m, 22 Dec-এর chart: এই pattern-এর একমাত্র নেওয়া trade"]]}}},
+  imgs:[["f-two.webp","15m, 22 Dec-এর chart: এই pattern-এর একমাত্র নেওয়া trade"]]}}},
 {d:"2026-12-28",title:"Sweep-এর গোনা শুরু, আর retest-এর 1ম paper trade",courses:{sweep:{
   line:"5টা নিয়মে হ্যাঁ। Low-তে sweep এল, কিন্তু 1:2 হলো না।",
   thought:"দাম আগের দিনের low 3607-এর উপরে ফিরে 3614.6-এ close করল, বড় সবুজ candle-এ। এবার 3607-3612-এ ফিরে সবুজ close দিলে buy, target 3620।",
