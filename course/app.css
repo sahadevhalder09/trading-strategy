@@ -35,7 +35,7 @@ nav{display:flex;gap:4px}.bar nav a{display:grid;place-items:center;min-height:4
 .btn:hover{filter:brightness(1.08)}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--soft)}
 /* চক */
 .ck{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--c);stroke-width:2.8;stroke-linejoin:round;pointer-events:none}
-.ck.full{fill:var(--c)}
+.ck.fl{fill:var(--c)}
 .sh{fill:none;stroke:var(--c);stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round;overflow:visible;display:block}
 .sh .lv{stroke:var(--soft);stroke-width:.7;stroke-dasharray:3.4 2.6}.sh .dust{stroke-width:.7;opacity:.45}
 /* রঙিন শিরোনাম */
