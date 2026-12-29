@@ -23,6 +23,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 header{background:var(--head);color:var(--headink);padding-block:34px 30px}
 header p{max-width:60ch;margin-top:10px;font-size:19px}
 header .note{color:#c4bbb0;font-size:16px}
+.hd{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.lms{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:4px 18px;border-radius:6px;background:var(--headink);color:var(--head);font-weight:700;text-decoration:none}
+.lms:hover{background:#fff}
+.lms:focus-visible{outline-color:#ff8a70}
 .bar{position:sticky;top:0;z-index:5;background:var(--head);color:var(--headink);border-top:1px solid #3b3631}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
 .tabs::-webkit-scrollbar{display:none}
@@ -117,7 +121,7 @@ dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 </head>
 <body>
 <header><div class="wrap">
-<h1>Strategy ধরে trading শেখা</h1>
+<div class="hd"><h1>Strategy ধরে trading শেখা</h1><a class="lms" href="course/">LMS খোলো</a></div>
 <p id="lead"></p>
 <p class="note">Gold (XAUUSD), 15m chart। Sahadev আর Claude-এর শেখার খাতা। সব দাম পুরনো, যার যার নিজের দিনের। কোনোটাই সোমবারের signal না।</p>
 </div></header>
