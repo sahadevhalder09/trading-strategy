@@ -90,7 +90,7 @@ video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .tks.row{display:flex;flex-wrap:wrap;gap:0 34px;margin-top:6px;border-bottom:1.5px solid var(--line)}
 .tks.row .tk{display:flex;gap:12px;border:0;min-height:56px;white-space:nowrap}.tk .n{flex:none}
 .two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:28px 32px;margin-top:22px;align-items:start}
-.vids{display:grid;gap:18px}.vids h3{font:600 17px/1.5 "Hind Siliguri",sans-serif;margin-top:10px}.vids h3 span{font-weight:400;color:var(--soft)}
+.vids{display:grid;gap:18px}.tvs{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin:18px 0 8px;max-width:1000px}.tv{max-width:560px}.rules .tv{margin-top:12px}.tv h3{font:600 17px/1.5 "Hind Siliguri",sans-serif;margin-top:10px}.tv h3 span{font-weight:400;color:var(--soft)}.vids h3{font:600 17px/1.5 "Hind Siliguri",sans-serif;margin-top:10px}.vids h3 span{font-weight:400;color:var(--soft)}
 .deck{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;position:relative}.deck::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:start}
 .pic{background:#000}.pic button{display:block;width:100%}.pic img{display:block;width:100%;height:auto;max-height:580px;object-fit:contain;cursor:zoom-in}
@@ -147,7 +147,7 @@ dialog{border:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:non
 .view{overflow:auto;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr)}.view img{margin:auto;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;cursor:zoom-in;display:block}.view.big1{display:block}.view.big1 img{max-width:none;max-height:none;height:auto;width:max(1800px,170%);cursor:zoom-out}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px}.ctl p{flex:1 1 220px;font-size:15.5px}.ctl button{min-height:44px;padding:4px 16px;border:2px solid var(--soft);border-radius:5px}
 @media(max-width:1000px){.hero .plate{padding:14px 16px}.hero .plate .sh{width:76px}.cards,.cards.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.tl>li{grid-template-columns:96px minmax(0,1fr)}.tl .shotc{grid-column:2}}
-@media(max-width:760px){:root{--f:10px}.hero .wrap,.acct,.pair,.ask.pic2{grid-template-columns:minmax(0,1fr)}.bar .wrap{min-height:58px}.brand{font-size:21px}.bar nav a{font-size:16px;padding-inline:8px}
+@media(max-width:760px){.tvs{grid-template-columns:minmax(0,1fr)}:root{--f:10px}.hero .wrap,.acct,.pair,.ask.pic2{grid-template-columns:minmax(0,1fr)}.bar .wrap{min-height:58px}.brand{font-size:21px}.bar nav a{font-size:16px;padding-inline:8px}
 .plate,.plate.wide{padding:14px 18px}.plate .sh,.plate.wide .sh{width:84px}.pl{gap:10px}
 .cards,.cards.n5{grid-template-columns:minmax(0,1fr);gap:14px}.card{padding:16px 18px}.cd{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:14px;align-items:center}.card .sh{order:2;margin:0;width:104px}.card h3,.cards.n5 h3{font-size:24px}.card p{font-size:16px}.card .cn{margin-top:4px}
 .tks.row{gap:0 22px}.tks.row .tk{min-height:48px;font-size:17px;gap:9px}

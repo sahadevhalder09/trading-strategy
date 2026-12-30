@@ -37,7 +37,10 @@ const num=(c,i,now)=>{const ok=isDone(c,i);return `<i class="n${ok?" ok":now?" n
 const said=(c,i)=>isDone(c,i)?" (শেষ)":"";
 
 const thumb=(f,cap)=>{const d=DM[f]||[16,9];return `<button type="button" class="thumb" data-img="${X(f)}" data-cap="${X(cap)}" aria-label="${X("বড় করে দেখো: "+cap)}"><img src="images/${X(f)}" width="${d[0]}" height="${d[1]}" loading="lazy" alt="${X(cap)}"></button>`};
-const vid=v=>`<video controls playsinline preload="metadata" src="videos/${X(v.file)}.mp4" poster="videos/${X(v.file)}.webp" aria-label="${X(v.title)}"></video>`;
+const vid=(v,p)=>`<video controls playsinline preload="${p||"metadata"}" src="videos/${X(v.file)}.mp4" poster="videos/${X(v.file)}.webp" aria-label="${X(v.title)}"></video>`;
+/* নেওয়া trade-এর ছোট video, trades.js থেকে */
+const tvid=v=>`<div class="tv">${vid(v,"none")}<h3>${X(v.title)} <span>${X(v.time)}</span></h3></div>`;
+const tvids=T=>{const v=T.filter(x=>x.video);return v.length?`<div class="vids tvs">${v.map(x=>tvid(x.video)).join("")}</div><p class="small">আসল chart-এ বানানো, ফল জানার পরে। কারণগুলো Claude-এর chart পড়া।</p>`:""};
 /* lesson-এর টিক-তালিকা */
 const ticks=(c,at,short)=>{const k=nextL(c),all=nDone(c)===c.lessons.length;return c.lessons.map((l,i)=>`<a class="tk${(at??(all?-1:k))===i?" on":""}" href="#${c.id}-${i+1}"${at===i?' aria-current="page"':""} aria-label="${X("Lesson "+(i+1)+": "+l.title+said(c,i))}">${num(c,i,(at??(all?-1:k))===i)}<span>${X(short?l.map:l.title)}</span></a>`).join("")};
 
@@ -64,10 +67,11 @@ function head(c,tab){const s=ST[c.id],n=D.filter(x=>x.courses?.[c.id]).length;
  <div class="tabs" role="navigation" aria-label="Course-এর ভাগ">${[["","Lesson"],["-rules","নিয়ম"],["-days","দিন ধরে ("+n+")"]].map(([k,t])=>`<a href="#${c.id+k}"${k===tab?' aria-current="page"':""}>${t}</a>`).join("")}</div></div></section>`}
 function lessons(c){const k=nextL(c),all=nDone(c)===c.lessons.length;
  return head(c,"")+`<section><div class="wrap"><ul class="les">${c.lessons.map((l,i)=>`<li><a class="lrow" href="#${c.id}-${i+1}">${num(c,i,!all&&i===k)}<img src="videos/${l.videos[0].file}.webp" width="1280" height="720" alt="" loading="lazy"><div class="t"><h3>${i+1}. ${X(l.title)}</h3><p>${X(l.goal)}</p><p class="small">${l.videos.length}টা video, ${l.slides.length}টা slide, 1টা প্রশ্ন</p></div>${isDone(c,i)?'<span class="tag on">শেষ</span>':""}</a></li>`).join("")}</ul></div></section>
+ ${(T=>T?`<section class="sec dark"><div class="wrap"><h2>নেওয়া trade-এর video</h2>${T}</div></section>`:"")(tvids(TR.filter(x=>x.course===c.id)))}
  <section class="sec"><div class="wrap"><h2>${X(c.full.title)}</h2><p class="lead">${X(c.full.time)} মিনিটের। Lesson-এ এটারই ছোট ছোট অংশ আছে।</p><div class="full">${vid(c.full)}</div><p class="small" style="margin-top:10px">${X(c.videoNote)}</p></div></section>`}
 const Rs=r=>(r>0?"+":r<0?"−":"")+Math.abs(Math.round(r*10)/10)+"R";
 /* নেওয়া trade-এর খাতা, trades.js থেকে */
-const ledger=c=>{const t=TR.filter(x=>x.course===c.id);if(!t.length)return "";return `<section class="sec dark"><div class="wrap"><h2>নেওয়া trade: ${t.length} / ${GOAL[c.id]}</h2><p class="lead">সব মিলিয়ে প্রায় ${Rs(t.reduce((a,x)=>a+(x.r||0),0))}। 1R মানে entry থেকে প্রথম SL পর্যন্ত ঝুঁকি। এত কম trade-এ কিছু প্রমাণ হয় না।</p><ol class="rules">${t.map((x,i)=>`<li><b>${i+1}. <a href="#day-${x.d}-${c.id}">${day(x.d)}</a>, ${X(x.side)}</b><span>${x.res==="mid"&&x.r>0?"লাভে বন্ধ, ":""}${X(RES[x.res]||"এখনও খোলা")}${x.r==null?"":", "+(x.est?"আন্দাজে ":"")+Rs(x.r)}। ${X(x.rules)}।<br><span class="small">${X(x.told)}</span></span></li>`).join("")}</ol></div></section>`};
+const ledger=c=>{const t=TR.filter(x=>x.course===c.id);if(!t.length)return "";return `<section class="sec dark"><div class="wrap"><h2>নেওয়া trade: ${t.length} / ${GOAL[c.id]}</h2><p class="lead">সব মিলিয়ে প্রায় ${Rs(t.reduce((a,x)=>a+(x.r||0),0))}। 1R মানে entry থেকে প্রথম SL পর্যন্ত ঝুঁকি। এত কম trade-এ কিছু প্রমাণ হয় না।</p><ol class="rules">${t.map((x,i)=>`<li><b>${i+1}. <a href="#day-${x.d}-${c.id}">${day(x.d)}</a>, ${X(x.side)}</b><span>${x.res==="mid"&&x.r>0?"লাভে বন্ধ, ":""}${X(RES[x.res]||"এখনও খোলা")}${x.r==null?"":", "+(x.est?"আন্দাজে ":"")+Rs(x.r)}। ${X(x.rules)}।<br><span class="small">${X(x.told)}</span>${x.video?tvid(x.video):""}</span></li>`).join("")}</ol></div></section>`};
 const rules=c=>head(c,"-rules")+ledger(c)+`<section class="sec"><div class="wrap"><h2>${c.rules.length}টা ${c.rulesOk?"":"প্রস্তাবিত "}নিয়ম</h2><p class="lead">${X(c.rulesNote)}</p><ol class="rules">${c.rules.map(([h,t],i)=>`<li><b>${i+1}. ${X(h)}</b><span>${X(t)}</span></li>`).join("")}</ol>
  <div class="pair"><div><h3>${X(c.oldRule.title)}</h3>${c.oldRule.text.map(t=>`<p>${X(t)}</p>`).join("")}</div><div><h3>এখনও খোলা</h3><ul>${c.open.map(t=>`<li>${X(t)}</li>`).join("")}</ul></div></div></div></section>`;
 
@@ -97,6 +101,7 @@ function oneDay(d,f){const x=dayOf(d),i=D.indexOf(x),T=tagsOf(d),M=CH[d].filter(
  ${!f&&x.note?`<p class="warn">${X(x.note)}</p>`:""}
  ${T.length?`<div class="filt" role="navigation" aria-label="কোন কথা দেখব"><a href="#day-${d}"${f?"":' aria-current="page"'}>সেদিনের সব (${CH[d].length})</a>${T.map(c=>`<a data-c="${c.id}" href="#day-${d}-${c.id}"${f===c.id?' aria-current="page"':""}>${X(c.name)} (${CH[d].filter(m=>(m.c||[]).includes(c.id)).length})</a>`).join("")}</div>`:""}
  <p class="small" style="margin-top:14px">${d==="2026-12-25"?"রাতের call-এর লেখা রূপ, ইংরেজি অংশ যেমন ছিল তেমন। কিছু শব্দ শুনতে ভুল হতে পারে।":"তখন যেমন লেখা হয়েছিল তেমনই। টাকার অঙ্ক আর trading-এর বাইরের কথা বাদ।"}</p>
+ ${tvids(TR.filter(y=>y.d===d&&(!f||y.course===f)))}
  <div class="chat">${M.map(m=>`<article class="m ${m.w==="n"?"nt":m.w}"><h3>${{u:"Sahadev",c:"Claude",n:"টীকা"}[m.w]}, ${clock(m.t)}</h3>${m.x?md(m.x):"<p>(শুধু chart পাঠিয়েছে)</p>"}${(m.i||[]).map(g=>thumb(g,(m.w==="u"?"Sahadev-এর পাঠানো chart, ":"Claude-এর দাগ দেওয়া chart, ")+day(d))).join("")}</article>`).join("")}</div>
  <div class="pn"><span>${p?`<a href="${to(p)}">আগের দিন: ${day(p.d)}</a>`:""}</span><span>${q?`<a href="${to(q)}">পরের দিন: ${day(q.d)}</a>`:""}</span></div></div></section><div class="sec"></div>`}
 
