@@ -1,6 +1,10 @@
-/* 20টা paper trade-এর হিসাব। Sweep-এর গোনা শুরু 28 Dec 2026, retest-এর (নতুন নিয়মে) 29 Dec 2026। 28 আর 29 Dec-এর retest দুটো আগের নিয়মের, এখানে বসবে না। শুধু নিয়ম মানা trade এখানে বসবে, entry-র আগে chart, SL, target আর কারণ লেখা থাকলে।
-   একটা trade = একটা লাইন, যেমন {d:"তারিখ",course:"sweep",res:"tp"}    res: tp | sl | cost | open
-   পাতা নিজেই গোনে, হাতে সংখ্যা লিখতে হয় না। */
+/* 20টা paper trade-এর হিসাব। Sahadev যে trade-ই নেয়, সেটা এখানে বসে, জিতুক বা হারুক, আগে জানাক বা পরে (30 Dec 2026 রাত 11টা)। নিয়ম বদলালেও গোনা শূন্য থেকে শুরু হয় না, কোন নিয়মে নেওয়া সেটা rules-এ লেখা থাকে।
+   একটা trade = একটা লাইন।   res: tp | sl | cost | mid (ঠিকও না, ভুলও না) | open   r: কত R, আন্দাজ হলে est:1   told: কখন জানা গেছে
+   পাতা নিজেই গোনে আর R যোগ করে, হাতে সংখ্যা লিখতে হয় না। */
 window.TRADE_GOAL={sweep:20,retest:20};
 window.TRADES=[
+{d:"2026-12-28",course:"retest",side:"Sell",res:"mid",r:0.5,rules:"28 Dec-এর নিয়ম: zone-এর নিচে লাল close",told:"ভাবনা আগে বলা, ঢোকার খবর পরে"},
+{d:"2026-12-29",course:"retest",side:"Sell",res:"sl",r:-1,rules:"29 Dec সকালের নিয়ম: দুটো লাল candle মিলিয়ে বড় ধরা চলত",told:"Plan আগে বলা, ঢোকার খবর পরে"},
+{d:"2026-12-30",course:"retest",side:"Buy",res:"sl",r:-1,est:1,rules:"30 Dec-এর buy নিয়ম, তবে candle সম্ভবত মেলেনি",told:"ঢোকার পরে জানানো"},
+{d:"2026-12-30",course:"retest",side:"Sell",res:"tp",r:1.8,rules:"30 Dec-এর failed breakout নিয়ম",told:"ঢোকার পরে জানানো"},
 ];
