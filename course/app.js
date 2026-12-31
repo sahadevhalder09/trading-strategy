@@ -6,7 +6,7 @@ const X=s=>String(s??"").replace(/-(?=[\u0980-\u09FF])/g,"-\u2060").replace(/[&<
 const MON="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "),WD=["রবি","সোম","মঙ্গল","বুধ","বৃহস্পতি","শুক্র","শনি"];
 const ymd=d=>d.split("-").map(Number),day=d=>{const[,m,n]=ymd(d);return n+" "+MON[m-1]},wday=d=>{const[y,m,n]=ymd(d);return WD[new Date(y,m-1,n).getDay()]+"বার"};
 const clock=t=>{const[h,m]=t.split(":").map(Number);return(h%12||12)+":"+String(m).padStart(2,"0")+(h<12?" AM":" PM")};
-const RES={learn:"শেখা",noentry:"Entry হয়নি",wrong:"ধারণা ভুল",sl:"SL লাগল",tp:"Target লাগল",cost:"Cost-এ বন্ধ",mid:"ঠিকও না, ভুলও না",live:"ফল এখনও বাকি",mix:"একটায় SL, একটায় target"};
+const RES={learn:"শেখা",noentry:"Entry হয়নি",wrong:"ধারণা ভুল",sl:"SL লাগল",tp:"Target লাগল",cost:"Cost-এ বন্ধ",mid:"ঠিকও না, ভুলও না",live:"ফল এখনও বাকি",mix:"একটায় SL, একটায় target",mixc:"একটায় SL, একটা প্রায় cost-এ"};
 const course=id=>C.find(c=>c.id===id),dayOf=d=>D.find(x=>x.d===d);
 
 /* হিসাব: R[lesson] = {done, ans, at}। browser-এ থাকে, আর claude.ai-তে খুললে database-এও, তাই phone আর Mac মিলে যায়।
@@ -71,7 +71,7 @@ function lessons(c){const k=nextL(c),all=nDone(c)===c.lessons.length;
  <section class="sec"><div class="wrap"><h2>${X(c.full.title)}</h2><p class="lead">${X(c.full.time)} মিনিটের। Lesson-এ এটারই ছোট ছোট অংশ আছে।</p><div class="full">${vid(c.full)}</div><p class="small" style="margin-top:10px">${X(c.videoNote)}</p></div></section>`}
 const Rs=r=>(r>0?"+":r<0?"−":"")+Math.abs(Math.round(r*10)/10)+"R";
 /* নেওয়া trade-এর খাতা, trades.js থেকে */
-const ledger=c=>{const t=TR.filter(x=>x.course===c.id);if(!t.length)return "";return `<section class="sec dark"><div class="wrap"><h2>নেওয়া trade: ${t.length} / ${GOAL[c.id]}</h2><p class="lead">সব মিলিয়ে প্রায় ${Rs(t.reduce((a,x)=>a+(x.r||0),0))}। 1R মানে entry থেকে প্রথম SL পর্যন্ত ঝুঁকি। এত কম trade-এ কিছু প্রমাণ হয় না।</p><ol class="rules">${t.map((x,i)=>`<li><b>${i+1}. <a href="#day-${x.d}-${c.id}">${day(x.d)}</a>, ${X(x.side)}</b><span>${x.res==="mid"&&x.r>0?"লাভে বন্ধ, ":""}${X(RES[x.res]||"এখনও খোলা")}${x.r==null?"":", "+(x.est?"আন্দাজে ":"")+Rs(x.r)}। ${X(x.rules)}।<br><span class="small">${X(x.told)}</span>${x.video?tvid(x.video):""}</span></li>`).join("")}</ol></div></section>`};
+const ledger=c=>{const t=TR.filter(x=>x.course===c.id);if(!t.length)return "";return `<section class="sec dark"><div class="wrap"><h2>নেওয়া trade: ${t.length} / ${GOAL[c.id]}</h2><p class="lead">সব মিলিয়ে প্রায় ${Rs(t.reduce((a,x)=>a+(x.r||0),0))}। 1R মানে entry থেকে প্রথম SL পর্যন্ত ঝুঁকি। এত কম trade-এ কিছু প্রমাণ হয় না।</p><ol class="rules">${t.map((x,i)=>`<li><b>${i+1}. ${dayOf(x.d)?`<a href="#day-${x.d}-${c.id}">${day(x.d)}</a>`:day(x.d)}, ${X(x.side)}</b><span>${x.res==="mid"&&x.r>0?"লাভে বন্ধ, ":""}${X(RES[x.res]||"এখনও খোলা")}${x.r==null?"":", "+(x.est?"আন্দাজে ":"")+Rs(x.r)}। ${X(x.rules)}।<br><span class="small">${X(x.told)}</span>${x.video?tvid(x.video):""}</span></li>`).join("")}</ol></div></section>`};
 const rules=c=>head(c,"-rules")+ledger(c)+`<section class="sec"><div class="wrap"><h2>${c.rules.length}টা ${c.rulesOk?"":"প্রস্তাবিত "}নিয়ম</h2><p class="lead">${X(c.rulesNote)}</p><ol class="rules">${c.rules.map(([h,t],i)=>`<li><b>${i+1}. ${X(h)}</b><span>${X(t)}</span></li>`).join("")}</ol>
  <div class="pair"><div><h3>${X(c.oldRule.title)}</h3>${c.oldRule.text.map(t=>`<p>${X(t)}</p>`).join("")}</div><div><h3>এখনও খোলা</h3><ul>${c.open.map(t=>`<li>${X(t)}</li>`).join("")}</ul></div></div></div></section>`;
 
